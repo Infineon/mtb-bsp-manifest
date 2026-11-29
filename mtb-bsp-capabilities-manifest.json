@@ -1118,6 +1118,15 @@
       },
       {
          "category": "Memory",
+         "description": "This chip has 16768K of flash memory.",
+         "name": "flash_16768k",
+         "token": "flash_16768k",
+         "types": [
+            "chip"
+         ]
+      },
+      {
+         "category": "Memory",
          "description": "This chip has 8K of flash memory.",
          "name": "flash_8k",
          "token": "flash_8k",

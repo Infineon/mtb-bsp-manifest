@@ -4970,13 +4970,17 @@
     </chips>
     <name>KIT_PSC3M5_EVK</name>
     <summary>The PSOC&#8482; Control C3 MCU Evaluation Kit (KIT_PSC3M5_EVK) is based on the PSOC&#8482; Control family of devices. It enables the evaluation and development of applications for the PSOC&#8482; Control C3 MCU.</summary>
-    <prov_capabilities>adc bsp_gen5 can cat1 cat1b comp dma epc2 flash_256k hal hppass i2c kit_psc3m5_evk low_power lptimer mcu_gp psc3m5 rtc smart_io spi sram_64k std_crypto uart</prov_capabilities>
+    <prov_capabilities>adc bsp_gen6 can cat1 cat1b comp dma epc2 flash_256k hal hppass i2c kit_psc3m5_evk low_power lptimer mcu_gp psc3 psc3m5 rtc smart_io spi sram_64k std_crypto uart</prov_capabilities>
     <description/>
     <documentation_url>https://www.infineon.com/KIT_PSC3M5_EVK</documentation_url>
     <versions>
-      <version tools_min_version="3.4.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen5">
+      <version tools_min_version="3.4.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen6">
         <num>Latest 3.X release</num>
         <commit>latest-v3.X</commit>
+      </version>
+      <version tools_min_version="3.4.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen6">
+        <num>3.4.0 release</num>
+        <commit>release-v3.4.0</commit>
       </version>
       <version tools_min_version="3.4.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen5">
         <num>3.3.0 release</num>
@@ -5017,13 +5021,17 @@
     </chips>
     <name>KIT_PSC3M5_CC1</name>
     <summary>PSOC&#8482; Control C3M5 Digital Power Control Card - This board has the PSOC&#8482; Control C3M5 device with debugger and 120 pin edge connector. Equipped with an Arm&#174; Cortex&#174;-M33 based PSOC&#8482; Control microcontroller from Infineon Technologies AG, the PSOC&#8482; Control C3M5 Digital Power Control Card is designed to use with different power boards to demonstrate the capabilities of Infineon's PSOC&#8482; Control C3M5 Microcontroller for power stage control applications.</summary>
-    <prov_capabilities>adc bsp_gen5 cat1 cat1b comp dma epc2 flash_256k hal hppass i2c kit_psc3m5_cc1 low_power lptimer mcu_gp psc3m5 rtc smart_io spi sram_64k std_crypto uart</prov_capabilities>
+    <prov_capabilities>adc bsp_gen6 cat1 cat1b comp dma epc2 flash_256k hal hppass i2c kit_psc3m5_cc1 low_power lptimer mcu_gp psc3 psc3m5 rtc smart_io spi sram_64k std_crypto uart</prov_capabilities>
     <description/>
     <documentation_url>https://www.infineon.com/KIT_PSC3M5_CC1</documentation_url>
     <versions>
-      <version tools_min_version="3.4.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen5">
+      <version tools_min_version="3.4.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen6">
         <num>Latest 3.X release</num>
         <commit>latest-v3.X</commit>
+      </version>
+      <version tools_min_version="3.4.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen6">
+        <num>3.4.0 release</num>
+        <commit>release-v3.4.0</commit>
       </version>
       <version tools_min_version="3.4.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen5">
         <num>3.3.0 release</num>
@@ -5064,13 +5072,17 @@
     </chips>
     <name>KIT_PSC3M5_CC2</name>
     <summary>PSOC&#8482; Control C3M5 Motor Control Card - This board has the PSOC&#8482; Control C3M5 device with debugger and 100 pin HD connector.", Equipped with an Arm&#174; Cortex&#174;-M33 based PSOC&#8482; Control microcontroller from Infineon Technologies AG,", the PSOC&#8482; Control C3M5 Motor Control Card is designed to be use with different power boards to demonstrate the capabilities of", Infineon's PSOC&#8482; Control C3M5 Microcontroller for motor control applications.</summary>
-    <prov_capabilities>adc bsp_gen5 can cat1 cat1b comp dma epc2 flash_256k hal hppass i2c kit_psc3m5_cc2 low_power lptimer mcu_gp psc3m5 rtc smart_io spi sram_64k std_crypto uart</prov_capabilities>
+    <prov_capabilities>adc bsp_gen6 can cat1 cat1b comp dma epc2 flash_256k hal hppass i2c kit_psc3m5_cc2 low_power lptimer mcu_gp psc3 psc3m5 rtc smart_io spi sram_64k std_crypto uart</prov_capabilities>
     <description/>
     <documentation_url>https://www.infineon.com/KIT_PSC3M5_CC2</documentation_url>
     <versions>
-      <version tools_min_version="3.4.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen5">
+      <version tools_min_version="3.4.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen6">
         <num>Latest 3.X release</num>
         <commit>latest-v3.X</commit>
+      </version>
+      <version tools_min_version="3.4.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen6">
+        <num>3.4.0 release</num>
+        <commit>release-v3.4.0</commit>
       </version>
       <version tools_min_version="3.4.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen5">
         <num>3.3.0 release</num>
@@ -5134,13 +5146,17 @@
     </chips>
     <name>KIT_PSC3M5_2GO</name>
     <summary>PSOC&amp;#8482; Control C3M5 Compact Kit - This board has the PSOC&amp;#8482; Control C3M5 device with debugger, IPM and BLDC motor.     Equipped with an Arm&amp;#174; Cortex&amp;#174;-M33 based PSOC&amp;#8482; Control microcontroller from Infineon Technologies AG,     The PSOC&amp;#8482; Control C3M5 Compact Kit is designed to demonstrate the capabilities of Infineon's PSOC&amp;#8482; Control C3M5     Microcontroller for motor control applications in a standalone plug and play form factor.     &lt;p&gt;&lt;b&gt;Note:&lt;/b&gt;&lt;/p&gt;     &lt;p&gt;Programming this kit requires installing &lt;a href="https://www.segger.com/downloads/jlink/#J-LinkSoftwareAndDocumentationPack"&gt;SEGGER J-Link software&lt;/a&gt;.&lt;/p&gt;</summary>
-    <prov_capabilities>adc bsp_gen5 can cat1 cat1b comp dma epc2 flash_256k hal hppass i2c kit_psc3m5_2go low_power lptimer mcu_gp psc3m5 rtc smart_io spi sram_64k std_crypto uart</prov_capabilities>
+    <prov_capabilities>adc bsp_gen6 can cat1 cat1b comp dma epc2 flash_256k hal hppass i2c kit_psc3m5_2go low_power lptimer mcu_gp psc3 psc3m5 rtc smart_io spi sram_64k std_crypto uart</prov_capabilities>
     <description>        &lt;div class="category"&gt;Kit Features:&lt;/div&gt;&lt;ul&gt;         &lt;li&gt;PSOC&amp;#8482; Control C3M5 (Arm&amp;#174; Cortex&amp;#174;-M33 based) Microcontroller&lt;/li&gt;         &lt;li&gt;On-board Debug Probe with USB interface supporting SWD &lt;/li&gt;         &lt;li&gt;Isolated J-Link debugger and UART virtual COM port, with Type C USB connector&lt;/li&gt;         &lt;li&gt;One user button and potentiometer&lt;/li&gt;         &lt;li&gt;Two user LEDs&lt;/li&gt;         &lt;li&gt;USB operation with boost for IPM gate and motor supply&lt;/li&gt;         &lt;li&gt;Multiple clock options&lt;/li&gt;         &lt;li&gt;IPM for driving the motor&lt;/li&gt;         &lt;li&gt;Small BLDC motor running on USB power&lt;/li&gt;         &lt;/ul&gt;&lt;p/&gt;         &lt;div class="category"&gt;Kit Contents:&lt;/div&gt;&lt;ul&gt;         &lt;li&gt;KIT_PSC3M5_2GO evaluation board&lt;/li&gt;         &lt;li&gt;Screwdriver for potentiometer&lt;/li&gt;         &lt;/ul&gt;</description>
     <documentation_url>https://www.infineon.com/KIT_PSC3M5_2GO</documentation_url>
     <versions>
-      <version tools_min_version="3.4.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen5">
+      <version tools_min_version="3.4.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen6">
         <num>Latest 3.X release</num>
         <commit>latest-v3.X</commit>
+      </version>
+      <version tools_min_version="3.4.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen6">
+        <num>3.4.0 release</num>
+        <commit>release-v3.4.0</commit>
       </version>
       <version tools_min_version="3.4.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen5">
         <num>3.3.0 release</num>
@@ -5560,13 +5576,17 @@
     </chips>
     <name>REF_OPTI_80V20A_GaN</name>
     <summary>This board has the PSOC&#8482; Control C3M5 device, a debugger, UART, power stage and the passive components. It is designed to demonstrate the capabilities of Infineon's GaN switches and PSOC&#8482; Control C3M5 microcontroller for power control applications.</summary>
-    <prov_capabilities>ref_opti_80v20a_gan adc can cat1 cat1b comp dma flash_256k hal hppass i2c low_power lptimer mcu_gp rtc spi smart_io sram_64k std_crypto uart epc2 psc3 psc3m5 bsp_gen5</prov_capabilities>
+    <prov_capabilities>ref_opti_80v20a_gan adc can cat1 cat1b comp dma flash_256k hal hppass i2c low_power lptimer mcu_gp rtc spi smart_io sram_64k std_crypto uart epc2 psc3 psc3m5 bsp_gen6</prov_capabilities>
     <description>               &lt;div class="category"&gt;Kit Features:&lt;/div&gt;&lt;ul&gt;                &lt;li&gt;PSC3M5FDS2LGQ1&lt;/li&gt;                &lt;li&gt;High Swing Input&lt;/li&gt;                &lt;li&gt;HRPWM usage to improve steps of duty cycle&lt;/li&gt;                &lt;li&gt;Deadtime reduction&lt;/li&gt;                &lt;li&gt;Communication Interface&lt;/li&gt;                &lt;li&gt;High power density solar optimiser&lt;/li&gt;                &lt;li&gt;100% duty cycle capability&lt;/li&gt;                &lt;li&gt;Optimized cost&lt;/li&gt;                &lt;li&gt;Easy interface with PsoC&lt;/li&gt;                &lt;                &lt;div class="category"&gt;Kit Contents:&lt;/div&gt;&lt;ul&gt;                &lt;li&gt;REF_OPTI_80V20A_GaN evaluation board&lt;/li&gt;                &lt;li&gt;USB Type-A to Type-C cable&lt;/li&gt;                &lt;                &lt;/ul&gt;</description>
     <documentation_url>https://www.infineon.com/REF_OPTI_80V20A_GaN</documentation_url>
     <versions>
-      <version tools_min_version="3.5.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen5">
+      <version tools_min_version="3.5.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen6">
         <num>Latest 3.X release</num>
         <commit>latest-v3.X</commit>
+      </version>
+      <version tools_min_version="3.5.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen6">
+        <num>3.4.0 release</num>
+        <commit>release-v3.4.0</commit>
       </version>
       <version tools_min_version="3.5.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen5">
         <num>3.3.0 release</num>
@@ -5591,7 +5611,7 @@
     </chips>
     <name>REF_80VDC_3_5_KW_OPE2</name>
     <summary>PSOC&#8482; Control C3M5 based 80V 3.5kW Motor Control Reference Design</summary>
-    <prov_capabilities>adc can cat1 cat1b comp dma epc2 flash_256k hal hppass i2c low_power lptimer mcu_gp psc3 psc3m5 ref_80vdc_3_5_kw_ope2 rtc smart_io spi sram_64k std_crypto uart</prov_capabilities>
+    <prov_capabilities>adc can cat1 cat1b comp dma epc2 flash_256k hal hppass i2c low_power lptimer mcu_gp psc3 psc3m5 ref_80vdc_3_5_kw_ope2 rtc smart_io spi sram_64k std_crypto uart bsp_gen6</prov_capabilities>
     <description><![CDATA[
       <div class="category">Kit Features:</div>
       <ul>
@@ -5609,9 +5629,13 @@
     ]]></description>
     <documentation_url>https://www.infineon.com/evaluation-board/REF-80VDC-3-5KW-OPE2</documentation_url>
     <versions>
-      <version tools_min_version="3.5.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen5">
+      <version tools_min_version="3.5.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen6">
         <num>Latest 3.X release</num>
         <commit>latest-v3.X</commit>
+      </version>
+      <version tools_min_version="3.5.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen6">
+        <num>3.4.0 release</num>
+        <commit>release-v3.4.0</commit>
       </version>
       <version tools_min_version="3.5.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen5">
         <num>3.3.0 release</num>
@@ -5636,7 +5660,7 @@
     </chips>
     <name>KIT_PSC3M5_MTR_48V_25A</name>
     <summary>KIT_PSC3M5_MTR_48V_25A - PSOC&#8482; Control C3M5 Motor Control Board featuring the PSOC&#8482; Control C3M5 device together with 3 half bridges,     2 in-phase current measurements, an external temperature sensor, a 12V brake, and an on-board encoder (TLI5012 or TLI49012).     Equipped with an Arm&#174; Cortex&#174;-M33 based PSOC&#8482; Control microcontroller from Infineon Technologies AG,     the board is designed to be used directly with 3-phase motors to demonstrate the capabilities of Infineon's PSOC&#8482;     Control C3M5 Microcontroller for motor control applications.</summary>
-    <prov_capabilities>adc can cat1 cat1b comp dma epc2 flash_256k hal hppass i2c kit_psc3m5_mtr_48v_25a low_power lptimer mcu_gp psc3 psc3m5 rtc smart_io spi sram_64k std_crypto uart</prov_capabilities>
+    <prov_capabilities>adc can cat1 cat1b comp dma epc2 flash_256k hal hppass i2c kit_psc3m5_mtr_48v_25a low_power lptimer mcu_gp psc3 psc3m5 rtc smart_io spi sram_64k std_crypto uart bsp_gen6</prov_capabilities>
     <description><![CDATA[
       <div class="category">Kit Features:</div>
       <ul>
@@ -5663,9 +5687,13 @@
     ]]></description>
     <documentation_url>https://www.infineon.com/evaluation-board/KIT_PSC3M5_MTR_48V_25A</documentation_url>
     <versions>
-      <version tools_min_version="3.5.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen5">
+      <version tools_min_version="3.5.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen6">
         <num>Latest 3.X release</num>
         <commit>latest-v3.X</commit>
+      </version>
+      <version tools_min_version="3.5.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen6">
+        <num>3.4.0 release</num>
+        <commit>release-v3.4.0</commit>
       </version>
       <version tools_min_version="3.5.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen5">
         <num>3.3.0 release</num>
@@ -5686,7 +5714,7 @@
     </chips>
     <name>REF_MTR_48V_PSOCC3_GAN</name>
     <summary>REF_MTR_48V_PSOCC3_GAN - This reference design contains two boards that can be stacked together, so-called MCU board and power board.     MCU board is equipped with the PSOC&#8482; Control C3M5 device an Arm&#174; Cortex&#174;-M33 based PSOC&#8482; Control microcontroller from Infineon Technologies AG,     Together with the power board which is equipped with GaN devices and TMR current sensor, the reference design provides a total solution that can demonstrate the capabilities of     Infineon's PSOC&#8482; Control C3M5 Microcontroller and the benefit that GaN devices bring for motor control applications such as drones and robotics.</summary>
-    <prov_capabilities>adc can cat1 cat1b comp dma epc2 flash_256k hal hppass i2c low_power lptimer mcu_gp psc3 psc3m5 ref_mtr_48v_psocc3_gan rtc smart_io spi sram_64k std_crypto uart</prov_capabilities>
+    <prov_capabilities>adc can cat1 cat1b comp dma epc2 flash_256k hal hppass i2c low_power lptimer mcu_gp psc3 psc3m5 ref_mtr_48v_psocc3_gan rtc smart_io spi sram_64k std_crypto uart bsp_gen6</prov_capabilities>
     <description><![CDATA[
       <div class="category">Kit Features:</div>
       <ul>
@@ -5701,9 +5729,13 @@
     ]]></description>
     <documentation_url>https://www.infineon.com/evaluation-board/REF-MTR-48V30A-PSC3-GAN</documentation_url>
     <versions>
-      <version tools_min_version="3.5.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen5">
+      <version tools_min_version="3.5.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen6">
         <num>Latest 3.X release</num>
         <commit>latest-v3.X</commit>
+      </version>
+      <version tools_min_version="3.5.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen6">
+        <num>3.4.0 release</num>
+        <commit>release-v3.4.0</commit>
       </version>
       <version tools_min_version="3.5.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen5">
         <num>3.2.0 release</num>
