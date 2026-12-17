@@ -1910,6 +1910,15 @@
       },
       {
          "category": "Chip Families",
+         "description": "This chip is in the TRAVEO T2G-B-H Lite family.",
+         "name": "t2gbh_lite",
+         "token": "t2gbh_lite",
+         "types": [
+            "chip"
+         ]
+      },
+      {
+         "category": "Chip Families",
          "description": "This chip is in the TRAVEO T2G-C-2D family.",
          "name": "t2gc2d",
          "token": "t2gc2d",

@@ -1875,7 +1875,7 @@
     </chips>
     <name>KIT_T2G_B-H-16M_LITE</name>
     <summary>The KIT_T2G_B-H-16M_LITE, a 176-pin evaluation board is based on the TRAVEO&#8482; T2G family of devices designed for automotive and industrial applications. The evaluation board carries a CYT6BJ8DDE microcontroller, and headers compatible with Arduino for interfacing Arduino shields. In addition, the board features an on-board programmer/debugger (KitProg3), two 512-Mbit QSPI NOR flashes, CAN FD transceiver, 10BASE-T1S Multidrop Ethernet network interface, a Shield2Go connector interface and MikroBUS connector interface, three user LEDs, one potentiometer, and two push buttons.  The board supports operating voltages from 3.3 V to 5.0 V for CYT6BJ device.     &lt;p&gt;&lt;b&gt;Note:&lt;/b&gt;&lt;/p&gt;     &lt;p&gt;Some additional setups will allow you to use more code examples than those shown on the next page. Click &lt; a href="https://github.com/Infineon/TRAVEO_T2G_code_examples#how-to-setup"&gt;here&lt;/a&gt; for setup instructions.&lt;/p&gt;</summary>
-    <prov_capabilities>adc arduino can cat1 cat1c dma ethernet flash_8384k hal i2c i2s kit_t2g_b_h_16m_lite led lin low_power lptimer mcu_gp memory memory_qspi multi_core nor_flash qspi rtc smart_io spi sram_1024k std_crypto switch t2gbh t2gbh_lite uart</prov_capabilities>
+    <prov_capabilities>adc arduino can cat1 cat1c dma ethernet flash_16768k hal i2c i2s kit_t2g_b_h_16m_lite led lin low_power lptimer mcu_gp memory memory_qspi multi_core nor_flash qspi rtc smart_io spi sram_2048k std_crypto switch t2gbh t2gbh_lite uart</prov_capabilities>
     <description><![CDATA[
       <div class="category">Kit Features:</div>
       <ul>
@@ -5292,6 +5292,10 @@
         <commit>latest-v1.X</commit>
       </version>
       <version tools_min_version="3.7.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen6">
+        <num>1.6.0 release</num>
+        <commit>release-v1.6.0</commit>
+      </version>
+      <version tools_min_version="3.7.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen6">
         <num>1.5.0 release</num>
         <commit>release-v1.5.0</commit>
       </version>
@@ -5334,6 +5338,10 @@
       <version tools_min_version="3.7.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen6">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version tools_min_version="3.7.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen6">
+        <num>1.6.0 release</num>
+        <commit>release-v1.6.0</commit>
       </version>
       <version tools_min_version="3.7.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen6">
         <num>1.5.0 release</num>
@@ -5380,6 +5388,10 @@
         <commit>latest-v1.X</commit>
       </version>
       <version tools_min_version="3.7.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen6">
+        <num>1.6.0 release</num>
+        <commit>release-v1.6.0</commit>
+      </version>
+      <version tools_min_version="3.7.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen6">
         <num>1.5.0 release</num>
         <commit>release-v1.5.0</commit>
       </version>
@@ -5422,6 +5434,10 @@
       <version tools_min_version="3.7.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen6">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version tools_min_version="3.7.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen6">
+        <num>1.6.0 release</num>
+        <commit>release-v1.6.0</commit>
       </version>
       <version tools_min_version="3.7.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen6">
         <num>1.5.0 release</num>
@@ -5887,6 +5903,10 @@
       <version tools_min_version="3.7.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen6">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version tools_min_version="3.7.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen6">
+        <num>1.6.0 release</num>
+        <commit>release-v1.6.0</commit>
       </version>
       <version tools_min_version="3.7.0" flow_version="2.0" prov_capabilities_per_version="bsp_gen6">
         <num>1.5.0 release</num>
